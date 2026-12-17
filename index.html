@@ -3,271 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="GolApp Studio conçoit des applications mobiles utiles, soignées et respectueuses de leurs utilisateurs. Découvrez le studio et Vayvi.">
-  <meta property="og:title" content="GolApp Studio — Des applications utiles, pensées avec soin.">
-  <meta property="og:description" content="Studio indépendant de création d'applications mobiles. Découvrez GolApp Studio et Vayvi.">
+  <meta name="theme-color" content="#111a30">
+  <meta name="description" content="GolApp Studio, studio indépendant de création d’applications mobiles et d’outils numériques utiles. Découvrez Vayvi et notre approche.">
+  <meta property="og:title" content="GolApp Studio — Le numérique, à taille humaine">
+  <meta property="og:description" content="Des applications et des outils numériques conçus pour simplifier le quotidien.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://shamsgolap.github.io/golapp-studio-website/">
   <link rel="canonical" href="https://shamsgolap.github.io/golapp-studio-website/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
-  <title>GolApp Studio — Studio indépendant d'applications mobiles</title>
+  <script src="./script.js" defer></script>
+  <title>GolApp Studio — Le numérique, à taille humaine</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
-
-  <header class="site-header" data-header>
+  <header class="site-header">
     <div class="container nav-shell">
-      <a class="brand" href="#top" aria-label="GolApp Studio — Accueil">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 44 44" role="img">
-            <rect x="2" y="2" width="40" height="40" rx="12"></rect>
-            <path d="M28.9 14.4a10.2 10.2 0 1 0 1.8 13.8h-7.3v-5.1h13.1c.2 1.2.1 2.4-.2 3.6A15.3 15.3 0 1 1 25.8 9.2l3.1 5.2Z"></path>
-          </svg>
-        </span>
-        <span>GolApp <strong>Studio</strong></span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
-        <span></span><span></span>
-        <span class="sr-only">Ouvrir le menu</span>
-      </button>
-
-      <nav id="site-nav" class="site-nav" aria-label="Navigation principale" data-nav>
-        <a href="#studio">Le studio</a>
-        <a href="#applications">Applications</a>
-        <a href="#approche">Approche</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+      <a class="brand" href="#top" aria-label="GolApp Studio — Accueil"><img src="./favicon.svg" width="36" height="36" alt=""><span>GolApp <strong>Studio</strong></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Navigation principale">
+        <a href="#studio">Le studio</a><a href="#applications">Les projets</a><a href="#approche">Notre approche</a><a class="nav-cta" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
-
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" id="top">
-      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-dot"></span> Studio indépendant · France</div>
-          <h1>Des applications utiles.<br><span>Pensées avec soin.</span></h1>
-          <p class="hero-lead">
-            GolApp Studio imagine et développe des expériences mobiles simples, claires et respectueuses de leurs utilisateurs.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#applications">Découvrir Vayvi <span aria-hidden="true">↘</span></a>
-            <a class="button button-ghost" href="#studio">Découvrir le studio</a>
-          </div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Studio indépendant · France</p>
+          <h1>Le numérique,<br><em>à taille humaine.</em></h1>
+          <p class="hero-lead">Des applications mobiles et des outils numériques utiles, simples à prendre en main et pensés pour la vie de tous les jours.</p>
+          <div class="actions"><a class="button primary" href="#applications">Découvrir nos projets <span aria-hidden="true">↘</span></a><a class="button secondary" href="#studio">Faire connaissance</a></div>
+          <p class="hero-note">Créer avec soin. Améliorer avec vos retours.</p>
         </div>
-
-        <div class="hero-visual reveal reveal-delay" aria-label="Aperçu graphique de l'univers GolApp Studio">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-caption">01 / UN APERÇU DE NOTRE UNIVERS</div>
+          <div class="orbit"></div>
           <div class="phone">
-            <div class="phone-top"><span></span></div>
-            <div class="phone-screen">
-              <div class="mini-brand">V</div>
-              <p class="phone-kicker">VAYVI</p>
-              <h2>Mieux comprendre<br>ce qui compte.</h2>
-              <div class="signal-card signal-green">
-                <span>Écoute & respect</span>
-                <strong>+8</strong>
-              </div>
-              <div class="signal-card signal-red">
-                <span>Communication</span>
-                <strong>−3</strong>
-              </div>
-              <div class="phone-pill">Prendre du recul</div>
-            </div>
+            <div class="phone-notch"></div>
+            <div class="phone-head"><span class="app-icon vayvi">V</span><span>Vayvi<small>Un moment pour soi</small></span></div>
+            <div class="phone-title">Et si on prenait un peu de recul&nbsp;?</div>
+            <div class="phone-card"><span>01</span> Ce que je ressens</div>
+            <div class="phone-card"><span>02</span> Ce qui compte pour moi</div>
+            <div class="phone-card"><span>03</span> Ce que j’observe</div>
+            <div class="phone-action">À mon rythme</div>
           </div>
-          <div class="floating-chip chip-one"><span>●</span> Privacy by design</div>
-          <div class="floating-chip chip-two">Mobile first</div>
+          <div class="art-note"><span>✦</span> Moins de bruit,<br> plus de sens.</div>
+          <span class="art-disclaimer">Illustration conceptuelle · non contractuelle</span>
         </div>
-      </div>
-
-      <div class="container hero-foot reveal">
-        <p>Construire moins, mais construire mieux.</p>
-        <div class="hero-line"></div>
-        <span>01 — GolApp Studio</span>
       </div>
     </section>
-
-    <section class="section studio-section" id="studio">
-      <div class="container section-grid">
-        <div class="section-heading reveal">
-          <p class="section-index">01 / LE STUDIO</p>
-          <h2>Des produits numériques qui vont <span>à l'essentiel.</span></h2>
-        </div>
-        <div class="section-copy reveal">
-          <p class="large-copy">
-            GolApp Studio est un studio indépendant dédié à la création d'applications mobiles utiles au quotidien.
-          </p>
-          <p>
-            Chaque produit part d'un besoin concret : comprendre un problème, retirer le superflu et proposer une expérience que l'on a envie de garder. Le design, la confidentialité et la qualité technique sont traités comme des fondations, pas comme des options.
-          </p>
-        </div>
+    <section id="studio" class="section studio">
+      <div class="container split">
+        <div><p class="eyebrow dark">01 / Le studio</p><h2>De vraies idées.<br>Des usages concrets.</h2></div>
+        <div><p class="intro">GolApp Studio est un projet de studio indépendant qui développe ses propres produits numériques.</p><p>Notre ambition : créer des applications mobiles, des logiciels et des outils web qui répondent à un besoin réel. Nous privilégions une expérience claire, une conception attentive et des améliorations progressives.</p><p>À terme, nous souhaitons aussi partager nos connaissances à travers des ressources et des formations.</p></div>
       </div>
-
-      <div class="container principles">
-        <article class="principle reveal">
-          <span class="principle-number">01</span>
-          <div class="principle-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <circle cx="12" cy="12" r="7.5"></circle>
-              <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"></circle>
-            </svg>
-          </div>
-          <h3>Utile</h3>
-          <p>Un produit commence par une vraie question à résoudre, pas par une liste de fonctionnalités.</p>
-        </article>
-        <article class="principle reveal">
-          <span class="principle-number">02</span>
-          <div class="principle-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <path d="M12 4.5 19.5 12 12 19.5 4.5 12 12 4.5Z"></path>
-            </svg>
-          </div>
-          <h3>Soigné</h3>
-          <p>Des interfaces lisibles, cohérentes et agréables, jusque dans les détails qui ne se voient presque pas.</p>
-        </article>
-        <article class="principle reveal">
-          <span class="principle-number">03</span>
-          <div class="principle-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
-              <path d="M12 3.8 18.3 6v5.2c0 4.1-2.5 7.3-6.3 9-3.8-1.7-6.3-4.9-6.3-9V6L12 3.8Z"></path>
-              <path d="m9.2 12 1.8 1.8 3.8-4"></path>
-            </svg>
-          </div>
-          <h3>Respectueux</h3>
-          <p>La donnée personnelle reste minimale. La confiance de l'utilisateur fait partie du produit.</p>
-        </article>
+      <div class="container values">
+        <article><span class="value-number">01</span><h3>Utile</h3><p>Partir d’un besoin plutôt que d’une accumulation de fonctionnalités.</p></article>
+        <article><span class="value-number">02</span><h3>Accessible</h3><p>Des interfaces lisibles, des choix compréhensibles et moins de friction.</p></article>
+        <article><span class="value-number">03</span><h3>Respectueux</h3><p>Limiter les données nécessaires et expliquer les choix qui concernent la vie privée.</p></article>
       </div>
     </section>
-
-    <section class="section apps-section" id="applications">
+    <section id="applications" class="section projects">
       <div class="container">
-        <div class="section-heading section-heading-row reveal">
-          <div>
-            <p class="section-index">02 / APPLICATIONS</p>
-            <h2>Le premier projet du studio.</h2>
+        <p class="eyebrow dark">02 / Nos projets</p><h2>Des produits qui prennent vie.</h2>
+        <p class="section-lead">Un premier projet mobile en phase de test et d’autres idées en préparation. Nous distinguons les produits accessibles des projets encore en développement.</p>
+        <article class="feature">
+          <div class="feature-copy">
+            <div class="product-head"><span class="app-icon vayvi" aria-hidden="true">V</span><div><h3>Vayvi</h3><span class="state"><span class="dot"></span> Programme de test Android</span></div></div>
+            <h4>Prendre du recul sur ses relations. Et sur soi.</h4>
+            <p>Un espace de réflexion pour mieux comprendre ses émotions, ses relations et ses besoins, sans jugement ni diagnostic.</p>
+            <div class="tags"><span>Réflexion personnelle</span><span>Relations</span><span>Android</span></div>
+            <div class="actions"><a class="button primary" href="https://shamsgolap.github.io/vayvi-testing/">Découvrir le programme de test <span aria-hidden="true">↗</span></a></div>
+            <a class="inline-link" href="https://shamsgolap.github.io/vayvi-privacy/cgu.html">Conditions d’utilisation de Vayvi</a>
           </div>
-          <p class="section-note">Conçu et développé<br>indépendamment.</p>
-        </div>
-
-        <article class="project-card reveal">
-          <div class="project-copy">
-            <div class="project-meta">
-              <span class="app-icon" aria-hidden="true">V</span>
-              <div>
-                <p class="project-name">Vayvi</p>
-                <p class="project-state"><span></span> Test fermé Android · Vayvi 0.3.0 disponible</p>
-              </div>
-            </div>
-            <h3>Prendre du recul sur ses relations. <span>Et sur soi.</span></h3>
-            <p class="project-description">
-              Vayvi aide à mieux se connaître, à comprendre ses émotions et à prendre du recul sur ses relations. La version 0.3.0, disponible pour les bêta-testeurs Android autorisés, ajoute une boussole intérieure, un portrait personnel, de petits défis, un journal émotionnel et un suivi relationnel enrichi, sans jugement ni diagnostic.
-            </p>
-            <div class="tag-row" aria-label="Caractéristiques de Vayvi">
-              <span>Réflexion</span>
-              <span>Relationnel</span>
-              <span>Données locales</span>
-              <span>Confidentialité</span>
-            </div>
-            <p class="project-description">
-              <a href="https://shamsgolap.github.io/vayvi-testing/" target="_blank" rel="noopener noreferrer">Découvrir le programme de test Android ↗</a>
-              <span aria-hidden="true"> · </span>
-              <a href="https://shamsgolap.github.io/vayvi-privacy/cgu.html" target="_blank" rel="noopener noreferrer">Conditions d’utilisation Vayvi</a>
-            </p>
-          </div>
-
-          <div class="project-art" aria-hidden="true">
-            <div class="vayvi-card card-back">
-              <div class="card-label">ANALYSE</div>
-              <div class="chart">
-                <i style="height:38%"></i><i style="height:54%"></i><i style="height:47%"></i><i style="height:72%"></i><i style="height:65%"></i><i style="height:84%"></i>
-              </div>
-            </div>
-            <div class="vayvi-card card-front">
-              <div class="score-ring">
-                <div><strong>+24</strong><span>Équilibre</span></div>
-              </div>
-              <div class="mini-stat"><span>Signaux positifs</span><strong>12</strong></div>
-              <div class="mini-stat"><span>À observer</span><strong>4</strong></div>
-            </div>
-          </div>
+          <div class="feature-art" aria-hidden="true"><div class="reflection-card"><span>UN ESPACE POUR SOI</span><div class="reflection-symbol">✳</div><strong>Observer.<br>Comprendre.<br>Avancer.</strong><p>Chaque chemin est différent.</p></div><small>Illustration conceptuelle</small></div>
         </article>
-
-        <div class="next-project reveal">
-          <span class="next-index" aria-hidden="true">
-            <svg viewBox="0 0 16 16" fill="none">
-              <path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
-            </svg>
-          </span>
-          <div>
-            <p>Et ensuite ?</p>
-            <h3>D'autres idées sont en construction.</h3>
-          </div>
-          <p>GolApp Studio grandira produit après produit, avec la même exigence : créer quelque chose qui mérite sa place sur votre écran.</p>
+        <div class="future-grid">
+          <article class="future"><span class="future-icon mint" aria-hidden="true">✳</span><p class="state">En préparation</p><h3>Bien-être au quotidien</h3><p>Des outils pour prendre du temps pour soi et cultiver des habitudes à son rythme.</p></article>
+          <article class="future"><span class="future-icon peach" aria-hidden="true">◎</span><p class="state">En préparation</p><h3>Accompagnement du changement</h3><p>Des pistes pour suivre ses objectifs personnels, sans pression ni culpabilisation.</p></article>
+          <article class="future"><span class="future-icon lavender" aria-hidden="true">▦</span><p class="state">En exploration</p><h3>Outils et ressources</h3><p>Des solutions web et des ressources pratiques pour faciliter le quotidien numérique.</p></article>
         </div>
       </div>
     </section>
-
-    <section class="section approach-section" id="approche">
-      <div class="container section-grid">
-        <div class="section-heading reveal">
-          <p class="section-index">03 / APPROCHE</p>
-          <h2>Simple côté utilisateur.<br><span>Exigeant en coulisses.</span></h2>
-        </div>
-        <div class="approach-list reveal">
-          <div class="approach-item">
-            <span>01</span>
-            <div><h3>Comprendre</h3><p>Partir du besoin, tester les hypothèses et écouter les retours réels.</p></div>
-          </div>
-          <div class="approach-item">
-            <span>02</span>
-            <div><h3>Construire</h3><p>Avancer par petites étapes, avec une base technique claire et maintenable.</p></div>
-          </div>
-          <div class="approach-item">
-            <span>03</span>
-            <div><h3>Affiner</h3><p>Tester sur de vrais appareils, corriger ce qui gêne et simplifier encore.</p></div>
-          </div>
-          <div class="approach-item">
-            <span>04</span>
-            <div><h3>Respecter</h3><p>Collecter le minimum nécessaire et expliquer clairement les choix qui concernent la vie privée.</p></div>
-          </div>
-        </div>
-      </div>
+    <section id="approche" class="section approach">
+      <div class="container split"><div><p class="eyebrow">03 / Notre approche</p><h2>Simple à utiliser.<br><em>Sérieux à concevoir.</em></h2><p>Nous cherchons l’équilibre entre qualité technique, utilité et simplicité.</p></div>
+        <ol class="steps"><li><strong>Comprendre</strong><span>Partir d’un besoin et écouter les retours.</span></li><li><strong>Construire</strong><span>Avancer par petites étapes, avec une base maintenable.</span></li><li><strong>Affiner</strong><span>Tester, corriger et simplifier avant de publier.</span></li><li><strong>Respecter</strong><span>Rendre nos choix compréhensibles, notamment sur la confidentialité.</span></li></ol></div>
     </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner reveal">
-        <p class="section-index">04 / CONTACT</p>
-        <h2>Une idée, une question<br>ou simplement envie de suivre le studio ?</h2>
-        <p>Pour cette première version, GolApp Studio est joignable via GitHub.</p>
-        <a class="button button-light" href="https://github.com/ShamsGolap" target="_blank" rel="noopener noreferrer">
-          Voir GitHub <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </section>
+    <section id="contact" class="section contact"><div class="container contact-box"><p class="eyebrow dark">04 / Contact</p><h2>Envie de suivre l’aventure&nbsp;?</h2><p>Retrouvez les projets publics du studio sur GitHub. Pour le moment, le site ne propose pas de formulaire de contact.</p><a class="button dark-button" href="https://github.com/ShamsGolap">Retrouver GolApp Studio sur GitHub <span aria-hidden="true">↗</span></a></div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <a class="brand footer-brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 44 44"><rect x="2" y="2" width="40" height="40" rx="12"></rect><path d="M28.9 14.4a10.2 10.2 0 1 0 1.8 13.8h-7.3v-5.1h13.1c.2 1.2.1 2.4-.2 3.6A15.3 15.3 0 1 1 25.8 9.2l3.1 5.2Z"></path></svg>
-        </span>
-        <span>GolApp <strong>Studio</strong></span>
-      </a>
-      <p>Applications mobiles indépendantes.<br>Conçues en France.</p>
-      <div class="footer-links">
-        <a href="./confidentialite.html">Confidentialité</a>
-        <a href="https://github.com/ShamsGolap/golapp-studio-website" target="_blank" rel="noopener noreferrer">Code source</a>
-      </div>
-      <p class="copyright">© <span data-year>2026</span> GolApp Studio.</p>
-    </div>
-  </footer>
-
-  <script src="./script.js"></script>
+  <footer class="site-footer"><div class="container footer-grid"><a class="brand" href="#top"><img src="./favicon.svg" width="36" height="36" alt=""><span>GolApp <strong>Studio</strong></span></a><p>Des produits numériques indépendants.<br>Conçus en France.</p><div class="footer-links"><a href="./confidentialite.html">Confidentialité</a><a href="https://github.com/ShamsGolap/golapp-studio-website">Code source</a></div><p>© <span data-year>2026</span> GolApp Studio.</p></div></footer>
 </body>
 </html>

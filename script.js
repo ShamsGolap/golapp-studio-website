@@ -1,51 +1,38 @@
-const header = document.querySelector("[data-header]");
-const nav = document.querySelector("[data-nav]");
-const toggle = document.querySelector("[data-nav-toggle]");
-
-const setHeaderState = () => {
-  header?.classList.toggle("scrolled", window.scrollY > 16);
-};
-
-setHeaderState();
-window.addEventListener("scroll", setHeaderState, { passive: true });
-
-if (toggle && nav) {
-  const closeNav = () => {
-    nav.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("nav-open");
-  };
-
-  toggle.addEventListener("click", () => {
-    const isOpen = nav.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(isOpen));
-    document.body.classList.toggle("nav-open", isOpen);
-  });
-
-  nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeNav));
-  window.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeNav();
-  });
-}
-
-document.querySelectorAll("[data-year]").forEach((node) => {
-  node.textContent = new Date().getFullYear();
-});
-
-const revealElements = document.querySelectorAll(".reveal");
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-if (reduceMotion || !("IntersectionObserver" in window)) {
-  revealElements.forEach((element) => element.classList.add("revealed"));
-} else {
-  const observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("revealed");
-        obs.unobserve(entry.target);
+(() => {
+  const toggle = document.querySelector("[data-nav-toggle]");
+  const nav = document.getElementById("site-nav");
+  const header = document.querySelector(".site-header");
+  if (toggle && nav && header) {
+    const mobile = window.matchMedia("(max-width: 720px)");
+    const setOpen = (open, restoreFocus = false) => {
+      nav.classList.toggle("open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      if (restoreFocus) toggle.focus();
+    };
+    toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+    nav.addEventListener("click", (event) => {
+      const link = event.target.closest("a");
+      if (link && mobile.matches) {
+        setOpen(false);
+        const target = document.getElementById(link.hash.slice(1));
+        if (target) {
+          if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+          target.focus({preventScroll: true});
+        }
       }
     });
-  }, { threshold: 0.12 });
-
-  revealElements.forEach((element) => observer.observe(element));
-}
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") setOpen(false, true);
+    });
+    document.addEventListener("click", (event) => {
+      if (!header.contains(event.target) && toggle.getAttribute("aria-expanded") === "true") setOpen(false);
+    });
+    mobile.addEventListener("change", () => {
+      const restore = mobile.matches && nav.contains(document.activeElement);
+      setOpen(false, restore);
+    });
+    header.classList.add("nav-ready");
+    toggle.hidden = false;
+  }
+  document.querySelectorAll("[data-year]").forEach(node => { node.textContent = new Date().getFullYear(); });
+})();
